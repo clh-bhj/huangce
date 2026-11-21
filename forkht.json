@@ -28,12 +28,6 @@
       "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/影探聚合.py"
     },
     {
-      "key": "剧OK",
-      "name": "剧OK.py",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/剧OK.py"
-    },
-    {
       "key": "采集合集",
       "name": "采集合集.py",
       "type": 3,
@@ -790,6 +784,12 @@
       "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/Taiav.py"
     },
     {
+      "key": "One",
+      "name": "One.py｜🔞",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/One.py"
+    },
+    {
       "key": "18av主站",
       "name": "18av主站.py｜🔞",
       "type": 3,
@@ -896,12 +896,6 @@
       "name": "jjavss.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/jjavss.py"
-    },
-    {
-      "key": "巨婴云播",
-      "name": "巨婴云播.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/巨婴云播.py"
     },
     {
       "key": "看日片",
@@ -2275,10 +2269,6 @@
    {
       "name": "Adult",
       "url": "https://gh-proxy.com/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
-    },
-   {
-      "name": "list4",
-      "url": "https://gh-proxy.com/https://github.com/atsushi444/iptv/blob/main/vod/list4.m3u"
     },
    {
       "name": "A",
